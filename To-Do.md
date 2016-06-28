@@ -1,5 +1,7 @@
 This project has recently been taken over, so there is some general code review to do, as well as a number of fresh ideas for improvements.
 
+Anything actionable will have an Issue created and not be listed here.
+Anything which we intend to look at but has no immediate action, and any large efforts to roadmap for will be listed here.
+
 Investigate:
-* BeanAPI.Store(...) returns an Object, which contains the Primary Key. Consider whether this could be a specific usable class instead of 'Object'
 * Whether there's anything which could be provided to help with WPF Data Binding
