@@ -10,3 +10,6 @@ Issues and PRs are added to this roadmap as they're worked on, or for any large 
 **1.2.5**
 
 TBD
+
+**Future**
+* MySql support in .Net Core
