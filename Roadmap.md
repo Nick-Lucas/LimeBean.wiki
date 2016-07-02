@@ -9,7 +9,5 @@ Anything which we intend to look at but has no immediate action, and any large e
 * At least one [bugfix](https://github.com/Nick-Lucas/LimeBean/pull/14)
 
 **1.2.5**
-TBD
 
-Investigate:
-* Whether there's anything which could be provided to help with WPF Data Binding
+TBD
