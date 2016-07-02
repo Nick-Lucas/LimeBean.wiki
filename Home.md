@@ -1,6 +1,9 @@
 Limebean is Hybrid-ORM designed to forgo the boilerplate classes needed by other ORMs to get started on a project, but make it possible to implement classes when needed.
 
 Contributors are welcome and Issues are updated regularly. If you have an idea, just submit an Issue or Pull Request!
+
 [Issues.](https://github.com/Nick-Lucas/LimeBean/issues)
-[Roadmap.](https://nick-lucas.github.io/LimeBean/)
+
+[Roadmap.](https://github.com/Nick-Lucas/LimeBean/wiki/Roadmap)
+
 [Documentation.](https://nick-lucas.github.io/LimeBean/)
